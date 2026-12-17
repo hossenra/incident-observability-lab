@@ -1,4 +1,4 @@
-# bongoDev Incident Observability Lab
+# Incident Observability Lab
 
 A hands-on Docker and observability lab for running a three-tier application with Docker Compose and monitoring it with Prometheus, Grafana, Loki, Grafana Alloy, Node Exporter, and cAdvisor.
 
@@ -54,7 +54,7 @@ Docker Container Logs
 ## Project Structure
 
 ```text
-bongodev-incident-observability-lab/
+incident-observability-lab/
 │
 ├── backend/
 ├── frontend/
@@ -202,7 +202,7 @@ Always deploy and verify the application before starting monitoring.
 ## Step 1 — Enter the project
 
 ```bash
-cd bongodev-incident-observability-lab
+cd incident-observability-lab
 ```
 
 ## Step 2 — Create the shared observability network

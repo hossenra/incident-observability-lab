@@ -366,7 +366,7 @@
   "refresh": "10s",
   "schemaVersion": 41,
   "tags": [
-    "bongoDev",
+    "incident-lab",
     "Docker",
     "Prometheus",
     "Loki"
@@ -380,8 +380,8 @@
   },
   "timepicker": {},
   "timezone": "browser",
-  "title": "bongoDev Incident App Observability",
-  "uid": "bongodev-incident-observability",
+  "title": "Incident App Observability",
+  "uid": "incident-observability",
   "version": 1,
   "weekStart": ""
 }
